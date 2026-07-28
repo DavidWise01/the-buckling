@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1900
+slug  : the-buckling
+seal  : 9421e642b18b29e92f2b08ee25594d65cf830ba8c76804ea0e568eb2d8213487
+prev  : c4faf608ac71fac5ab6dd4882ab9c7935d7c11a8f680057039d2ccd6e4cce225
+link  : 30c838c7a7095e677e49b6119942256794424780f5dab01042fa7e6124cada40
+head  : 30c838c7a7095e677e49b6119942256794424780f5dab01042fa7e6124cada40
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
